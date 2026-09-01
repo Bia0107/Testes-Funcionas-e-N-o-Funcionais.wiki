@@ -204,18 +204,25 @@ REFERÊNCIAS
 
  
 
-ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. NBR 14724: informação e documentação: trabalhos acadêmicos: apresentação. Rio de Janeiro: ABNT, 2011. 
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. NBR 14724: informação e documentação: trabalhos acadêmicos: apresentação. Rio de Janeiro: ABNT, 2011.   
 
-ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. NBR 6023: informação e documentação: referências: elaboração. Rio de Janeiro: ABNT, 2018. 
 
-ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. NBR 10520: informação e documentação: citações em documentos: apresentação. Rio de Janeiro: ABNT, 2023. 
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. NBR 6023: informação e documentação: referências: elaboração. Rio de Janeiro: ABNT, 2018.   
 
-ISTQB. International Software Testing Qualifications Board. Glossário de Termos de Teste. Disponível em: https://glossary.istqb.org. Acesso em: 01 set. 2026. 
 
-PRESSMAN, Roger S.; MAXIM, Bruce R. Engenharia de software: uma abordagem profissional. 8. ed. Porto Alegre: AMGH, 2016. 
+ASSOCIAÇÃO BRASILEIRA DE NORMAS TÉCNICAS. NBR 10520: informação e documentação: citações em documentos: apresentação. Rio de Janeiro: ABNT, 2023.   
 
-SOMMERVILLE, Ian. Engenharia de software. 10. ed. São Paulo: Pearson Education do Brasil, 2019. 
 
-BSTQB. Brazilian Software Testing Qualification Board. Disponível em: https://www.bstqb.org.br. Acesso em: 01 set. 2026. 
+ISTQB. International Software Testing Qualifications Board. Glossário de Termos de Teste. Disponível em: https://glossary.istqb.org. Acesso em: 01 set. 2026.   
+
+
+PRESSMAN, Roger S.; MAXIM, Bruce R. Engenharia de software: uma abordagem profissional. 8. ed. Porto Alegre: AMGH, 2016.   
+
+
+SOMMERVILLE, Ian. Engenharia de software. 10. ed. São Paulo: Pearson Education do Brasil, 2019.   
+
+
+BSTQB. Brazilian Software Testing Qualification Board. Disponível em: https://www.bstqb.org.br. Acesso em: 01 set. 2026.   
+
 
 
